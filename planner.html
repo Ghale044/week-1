@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriPlan | Eat Smart, Live Well</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body id="top">
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-icon">✳</span> Nutri<span>Plan</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="planner.html" aria-current="page">Diet planner</a></li>
+        <li class="nav-item"><a class="nav-link" href="tracker.html">Food tracker</a></li>
+        <li class="nav-item"><a class="nav-link" href="progress.html">Progress</a></li>
+        <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+        <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2 auth-nav" id="authNav"><a class="nav-link d-inline-block" href="account.html">Log in</a> <a class="btn btn-green btn-sm px-4" href="account.html#signup">Sign up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+<section class="page-hero"><div class="container"><div class="eyebrow">PERSONALISE YOUR ROUTINE</div><h1>Build a plan that <span>fits you.</span></h1><p>Share a few details to calculate your estimated BMI and daily energy needs.</p></div></section>
+<section class="section-space"><div class="container"><div class="row justify-content-center"><div class="col-lg-9"><div class="form-card">
+<form id="profileForm" novalidate><div class="form-section-title"><span>01</span><div><h3>Your details</h3><p>These details help us make an estimate.</p></div></div>
+<div class="row g-3">
+<div class="col-md-6"><label for="age" class="form-label">Age</label><div class="input-with-unit"><input type="number" class="form-control" id="age" min="16" max="100" placeholder="e.g. 24" required><span>years</span></div><div class="invalid-feedback">Enter an age between 16 and 100.</div></div>
+<div class="col-md-6"><label for="sex" class="form-label">Calculation setting</label><select class="form-select" id="sex" required><option value="">Choose one</option><option value="female">Female</option><option value="male">Male</option></select><div class="invalid-feedback">Please select an option.</div></div>
+<div class="col-md-6"><label for="height" class="form-label">Height</label><div class="input-with-unit"><input type="number" class="form-control" id="height" min="120" max="230" placeholder="e.g. 170" required><span>cm</span></div><div class="invalid-feedback">Enter height between 120 and 230 cm.</div></div>
+<div class="col-md-6"><label for="weight" class="form-label">Current weight</label><div class="input-with-unit"><input type="number" class="form-control" id="weight" min="30" max="300" step="0.1" placeholder="e.g. 72" required><span>kg</span></div><div class="invalid-feedback">Enter weight between 30 and 300 kg.</div></div>
+<div class="col-md-6"><label for="targetWeight" class="form-label">Target weight</label><div class="input-with-unit"><input type="number" class="form-control" id="targetWeight" min="30" max="300" step="0.1" placeholder="e.g. 68" required><span>kg</span></div><div class="invalid-feedback">Enter a valid target weight.</div></div>
+<div class="col-md-6"><label for="activity" class="form-label">Activity level</label><select class="form-select" id="activity" required><option value="">Choose activity</option><option value="1.2">Mostly sitting / little exercise</option><option value="1.375">Light activity (1–3 days/week)</option><option value="1.55">Moderate activity (3–5 days/week)</option><option value="1.725">Very active (6–7 days/week)</option></select><div class="invalid-feedback">Please choose your activity level.</div></div>
+<div class="col-md-6"><label for="goal" class="form-label">Your main goal</label><select class="form-select" id="goal" required><option value="">Choose your goal</option><option value="lose">Lose weight</option><option value="maintain">Maintain weight</option><option value="gain">Gain weight</option></select><div class="invalid-feedback">Please select a goal.</div></div>
+<div class="col-md-6"><label for="diet" class="form-label">Food preference</label><select id="diet" class="form-select"><option value="all">No preference</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option></select></div>
+<div class="col-md-6"><label for="cuisine" class="form-label">Favourite cuisine</label><select id="cuisine" class="form-select"><option value="mix">A mix of everything</option><option value="English">English</option><option value="Indian">Indian</option><option value="Nepali">Nepali</option></select></div></div>
+<div class="form-check mt-4"><input class="form-check-input" type="checkbox" id="disclaimerCheck" required><label class="form-check-label small-muted" for="disclaimerCheck">I understand these calculations are estimates, not medical advice.</label><div class="invalid-feedback">Please confirm before continuing.</div></div>
+<button type="submit" class="btn btn-green btn-lg w-100 mt-4">Calculate my plan →</button></form></div>
+<div id="planResults" class="results-card mt-4 d-none" aria-live="polite"><div class="results-header"><div><div class="eyebrow">YOUR STARTING POINT</div><h3>Your nutrition snapshot</h3></div><span class="result-badge">✳ Personal estimate</span></div>
+<div class="row g-3 my-2"><div class="col-sm-4"><div class="result-tile"><small>Estimated BMI</small><strong id="bmiValue">—</strong><span id="bmiLabel">—</span></div></div><div class="col-sm-4"><div class="result-tile"><small>Daily energy estimate</small><strong id="calorieValue">—</strong><span>kcal / day</span></div></div><div class="col-sm-4"><div class="result-tile"><small>Weight difference</small><strong id="differenceValue">—</strong><span>to your target</span></div></div></div><p id="planMessage" class="result-message mb-0"></p></div>
+<!-- Suggested foods and recipes: filled in by plan-suggestions.js after the form is submitted -->
+<div id="planSuggestions" class="suggestions-card mt-4" aria-live="polite" hidden>
+<h3 id="suggestTitle">Foods that suit your goal</h3>
+<p id="suggestIntro" class="result-message"></p>
+<ul id="suggestFoods" class="food-chips"></ul>
+<h4 class="h5 mt-4">Recipes to try</h4>
+<div id="suggestRecipes" class="row g-3"></div>
+</div>
+<!-- Weekly meal plan: built and saved by plan-suggestions.js -->
+<section id="weekPlan" class="week-plan-card mt-4" aria-labelledby="weekTitle" hidden>
+<div class="week-plan-head">
+<div><h3 id="weekTitle">Your 7-day meal plan</h3><p id="weekSummary" class="result-message mb-0"></p></div>
+<button type="button" id="shuffleWeek" class="btn btn-outline-dark">Shuffle meals ↻</button>
+</div>
+<div id="weekDays" class="week-days"></div>
+<p class="small-muted mt-3 mb-0">Click a dish to see the full recipe. Calories are approximate; adjust portions to reach your daily estimate.</p>
+</section>
+</div></div></div></section>
+</main>
+<footer class="footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+<a class="navbar-brand" href="index.html"><span class="brand-icon">✳</span> Nutri<span>Plan</span></a>
+<p class="mb-0">Eat smart. Live well. © <span class="year"></span> NutriPlan</p><span class="footer-links"><a href="about.html" class="back-top">About us</a> <a href="contact.html" class="back-top">Contact</a></span> <a href="#top" class="back-top">Back to top ↑</a></div>
+<div class="container"><p class="footer-note">NutriPlan provides general educational estimates only. It is not a substitute for personalised medical or dietetic advice.</p></div></footer>
+<div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="siteToast" class="toast" role="status" aria-live="polite"><div class="toast-header"><span class="toast-dot"></span><strong class="me-auto">NutriPlan</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button></div><div class="toast-body" id="toastMessage">Done!</div></div></div>
+<script src="js/vendor/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/recipe-data.js"></script>
+<script src="js/plan-suggestions.js"></script>
+<script src="js/calculator.js"></script>
+</body></html>

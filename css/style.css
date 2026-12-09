@@ -1,0 +1,1968 @@
+/* =========================================================
+    SITE SETTINGS (colours and fonts)
+    Used on: every page
+    Change a colour or font here and it changes across the whole site.
+    ========================================================= */
+
+ /* Colour and font variables used everywhere */
+ :root {
+   --green: #247a50;
+   --green-dark: #185b3a;
+   --green-light: #e9f4e9;
+   --orange: #f28b54;
+   --ink: #1f3028;
+   --muted: #75827a;
+   --cream: #fbfaf5;
+   --line: #e9eee8;
+   --font: "DM Sans", sans-serif;
+   --heading: "Outfit", sans-serif
+ }
+
+ /* Width and height include padding and border */
+ * {
+   box-sizing: border-box
+ }
+
+ /* Smooth scrolling; stops the sticky menu covering headings */
+ html {
+   scroll-behavior: smooth;
+   scroll-padding-top: 90px
+ }
+
+ /* Main font, text colour and white background */
+ body {
+   font-family: var(--font);
+   color: var(--ink);
+   background: #fff
+ }
+
+ /* Headings and logo use the Outfit font */
+ h1,
+ h2,
+ h3,
+ h4,
+ .navbar-brand {
+   font-family: var(--heading)
+ }
+
+ /* =========================================================
+    NAVIGATION BAR (top menu)
+    Used on: every page
+    The white menu bar, the NutriPlan logo and the page links.
+    ========================================================= */
+
+ /* White menu bar with a blurred background */
+ .navbar {
+   background: rgba(255, 255, 255, .96);
+   backdrop-filter: blur(12px);
+   border-bottom: 1px solid #edf0eb;
+   padding: 13px 0
+ }
+
+ /* NutriPlan logo text */
+ .navbar-brand {
+   font-weight: 800;
+   font-size: 1.55rem;
+   color: var(--ink);
+   letter-spacing: -.8px
+ }
+
+ /* 'Plan' part of the logo in green */
+ .navbar-brand span:last-child {
+   color: var(--green)
+ }
+
+ /* Orange star icon in the logo */
+ .brand-icon {
+   color: var(--orange);
+   margin-right: 4px
+ }
+
+ /* Menu links: grey and bold */
+ .nav-link {
+   color: #647168;
+   font-weight: 600;
+   font-size: .9rem
+ }
+
+ /* Link turns green on hover and on the current page */
+ .nav-link:hover,
+ .nav-link[aria-current=page] {
+   color: var(--green)
+ }
+
+ /* =========================================================
+    BUTTONS
+    Used on: every page
+    Shape and colours of the green and outlined buttons.
+    ========================================================= */
+
+ /* All buttons: rounded corners, bold text */
+ .btn {
+   border-radius: 12px;
+   font-weight: 700;
+   padding: 12px 20px;
+   transition: .2s
+ }
+
+ /* Main green button */
+ .btn-green {
+   background: var(--green);
+   color: #fff;
+   border: 1px solid var(--green);
+   box-shadow: 0 7px 16px rgba(36, 122, 80, .14)
+ }
+
+ /* Green button gets darker and lifts up on hover */
+ .btn-green:hover {
+   background: var(--green-dark);
+   border-color: var(--green-dark);
+   color: #fff;
+   transform: translateY(-2px)
+ }
+
+ /* Outlined button */
+ .btn-outline-dark {
+   border-color: #d9e1da;
+   color: var(--ink)
+ }
+
+ /* Outlined button fills dark on hover */
+ .btn-outline-dark:hover {
+   background: var(--ink);
+   color: #fff
+ }
+
+ /* =========================================================
+    HOME PAGE: TOP SECTION (hero)
+    Used on: index.html
+    The big heading, the salad photo and the two floating cards.
+    ========================================================= */
+
+ /* Cream background and spacing of the home top section */
+ .hero-section {
+   background: var(--cream);
+   padding: 78px 0 82px;
+   overflow: hidden
+ }
+
+ /* Small green label above a heading */
+ .eyebrow {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   color: var(--green);
+   font-size: .72rem;
+   letter-spacing: 1.8px;
+   font-weight: 800;
+   margin-bottom: 16px
+ }
+
+ /* Orange dot in the label */
+ .eyebrow-dot {
+   width: 8px;
+   height: 8px;
+   border-radius: 50%;
+   background: var(--orange)
+ }
+
+ /* Big home page heading */
+ .hero-section h1 {
+   font-size: clamp(3.5rem, 6vw, 5.6rem);
+   line-height: .99;
+   letter-spacing: -3.8px;
+   font-weight: 800;
+   color: #20372a
+ }
+
+ /* Green words inside headings */
+ .hero-section h1 span,
+ .section-heading h2 span,
+ .closing-cta h2 span,
+ .page-hero h1 span,
+ .display-heading span {
+   color: var(--green)
+ }
+
+ /* Paragraph under the home heading */
+ .hero-copy {
+   max-width: 490px;
+   color: #68766d;
+   line-height: 1.8;
+   font-size: 1.06rem;
+   margin-top: 22px
+ }
+
+ /* Row with the fruit icons and 'Small steps add up' */
+ .hero-proof {
+   display: flex;
+   align-items: center;
+   gap: 12px
+ }
+
+ /* Fruit icons in a row */
+ .proof-avatars {
+   display: flex
+ }
+
+ /* Each round fruit icon, slightly overlapping */
+ .proof-avatars span {
+   display: grid;
+   place-items: center;
+   width: 36px;
+   height: 36px;
+   border-radius: 50%;
+   background: #fff;
+   border: 2px solid var(--cream);
+   margin-right: -8px;
+   font-size: 17px
+ }
+
+ /* Text lines next to the icons */
+ .hero-proof strong,
+ .hero-proof small {
+   display: block
+ }
+
+ /* Bold line */
+ .hero-proof strong {
+   font-size: .85rem
+ }
+
+ /* Small grey line */
+ .hero-proof small {
+   color: var(--muted);
+   font-size: .75rem
+ }
+
+ /* Box holding the photo and floating cards */
+ .hero-visual {
+   position: relative;
+   max-width: 510px;
+   margin: auto;
+   padding: 20px 18px 26px
+ }
+
+ /* Rounded, slightly tilted photo frame */
+ .hero-image-wrap {
+   height: 430px;
+   border-radius: 48% 48% 28px 28px;
+   overflow: hidden;
+   transform: rotate(2deg);
+   box-shadow: 0 24px 55px rgba(41, 73, 48, .14)
+ }
+
+ /* Photo fills the frame */
+ .hero-image {
+   width: 100%;
+   height: 100%;
+   object-fit: cover
+ }
+
+ /* White cards floating over the photo */
+ .floating-note {
+   position: absolute;
+   z-index: 2;
+   display: flex;
+   align-items: center;
+   gap: 11px;
+   background: white;
+   padding: 13px 17px;
+   border-radius: 15px;
+   box-shadow: 0 12px 35px rgba(31, 58, 40, .12)
+ }
+
+ /* Text lines inside the floating cards */
+ .floating-note strong,
+ .floating-note small {
+   display: block
+ }
+
+ /* Bold line */
+ .floating-note strong {
+   font-size: .84rem
+ }
+
+ /* Small grey line */
+ .floating-note small {
+   color: var(--muted);
+   font-size: .72rem;
+   margin-top: 2px
+ }
+
+ /* Position of the top card */
+ .note-top {
+   top: 55px;
+   left: -14px
+ }
+
+ /* Position of the bottom card */
+ .note-bottom {
+   bottom: 55px;
+   right: -15px
+ }
+
+ /* Icon box inside a floating card */
+ .note-icon {
+   width: 39px;
+   height: 39px;
+   display: grid;
+   place-items: center;
+   background: var(--green-light);
+   border-radius: 12px;
+   font-size: 20px
+ }
+
+ /* Orange version of the icon box */
+ .note-icon.orange {
+   background: #fff0e7;
+   color: var(--orange)
+ }
+
+ /* Large orange star decoration */
+ .hero-sparkle {
+   position: absolute;
+   right: 4px;
+   top: 0;
+   color: var(--orange);
+   font-size: 50px
+ }
+
+ /* =========================================================
+    HOME PAGE: BENEFITS STRIP AND FEATURE CARDS
+    Used on: index.html
+    The 3 benefits under the hero and the 6 feature cards.
+    ========================================================= */
+
+ /* Strip with the 3 benefits */
+ .mini-benefits {
+   padding: 25px 0;
+   border-bottom: 1px solid var(--line)
+ }
+
+ /* One benefit: icon next to text */
+ .benefit-item {
+   display: flex;
+   align-items: center;
+   gap: 13px;
+   padding: 8px 12px
+ }
+
+ /* Square icon boxes for benefits and features */
+ .benefit-icon,
+ .feature-icon {
+   width: 43px;
+   height: 43px;
+   display: grid;
+   place-items: center;
+   border-radius: 13px;
+   font-size: 24px;
+   font-weight: 700
+ }
+
+ /* Mint green icon colour */
+ .mint {
+   background: #e9f5e9;
+   color: var(--green)
+ }
+
+ /* Peach icon colour */
+ .peach {
+   background: #fff0e7;
+   color: var(--orange)
+ }
+
+ /* Lilac icon colour */
+ .lilac {
+   background: #f0edff;
+   color: #8170c7
+ }
+
+ /* Text lines in a benefit */
+ .benefit-item strong,
+ .benefit-item small {
+   display: block
+ }
+
+ /* Bold line */
+ .benefit-item strong {
+   font-size: .9rem
+ }
+
+ /* Small grey line */
+ .benefit-item small {
+   font-size: .76rem;
+   color: var(--muted);
+   margin-top: 3px
+ }
+
+ /* Space above and below main sections */
+ .section-space {
+   padding: 82px 0
+ }
+
+ /* Space under a section heading */
+ .section-heading {
+   margin-bottom: 42px
+ }
+
+ /* Section heading size */
+ .section-heading h2 {
+   font-size: clamp(2rem, 4vw, 3rem);
+   font-weight: 800;
+   letter-spacing: -1.3px
+ }
+
+ /* Paragraph under a section heading */
+ .section-heading p {
+   color: var(--muted);
+   max-width: 580px;
+   margin: 10px auto 0;
+   line-height: 1.7
+ }
+
+ /* Feature card: white box with a border */
+ .feature-card {
+   display: block;
+   height: 100%;
+   padding: 26px;
+   border: 1px solid var(--line);
+   border-radius: 19px;
+   text-decoration: none;
+   color: var(--ink);
+   transition: .22s;
+   background: #fff
+ }
+
+ /* Card lifts up with a shadow on hover */
+ .feature-card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 14px 35px rgba(38, 65, 42, .09);
+   color: var(--ink)
+ }
+
+ /* Card title */
+ .feature-card h3 {
+   font-size: 1.15rem;
+   font-weight: 700;
+   margin: 18px 0 8px
+ }
+
+ /* Card text */
+ .feature-card p {
+   font-size: .86rem;
+   color: var(--muted);
+   line-height: 1.65;
+   min-height: 55px
+ }
+
+ /* Green 'Learn more' link text */
+ .feature-card b {
+   color: var(--green);
+   font-size: .82rem
+ }
+
+ /* The one green feature card */
+ .feature-highlight {
+   background: var(--green);
+   color: white
+ }
+
+ /* Light text on the green card */
+ .feature-highlight p,
+ .feature-highlight b {
+   color: #e1f0e4
+ }
+
+ /* White icon on the green card */
+ .feature-icon.white {
+   background: rgba(255, 255, 255, .18);
+   color: #fff
+ }
+
+ /* =========================================================
+    PAGE HEADING BAND
+    Used on: about, planner, tracker, progress, explore, recipes, contact
+    The cream band with the big title at the top of inner pages.
+    ========================================================= */
+
+ /* Cream title band */
+ .page-hero {
+   padding: 65px 0 58px;
+   background: var(--cream)
+ }
+
+ /* Big page title */
+ .page-hero h1 {
+   font-size: clamp(2.7rem, 5vw, 4.3rem);
+   font-weight: 800;
+   letter-spacing: -2px;
+   margin-bottom: 12px
+ }
+
+ /* Paragraph under the page title */
+ .page-hero p {
+   color: var(--muted);
+   max-width: 650px;
+   line-height: 1.7;
+   margin: 0
+ }
+
+ /* =========================================================
+    FORMS AND CARDS
+    Used on: planner, tracker, progress, contact, account
+    White rounded boxes around forms, and the look of labels, inputs and dropdowns.
+    ========================================================= */
+
+ /* White rounded box around a form or tracker */
+ .form-card,
+ .tracker-card {
+   background: #fff;
+   border: 1px solid var(--line);
+   border-radius: 22px;
+   padding: 30px;
+   box-shadow: 0 14px 45px rgba(36, 67, 44, .055)
+ }
+
+ /* Numbered heading inside a form */
+ .form-section-title {
+   display: flex;
+   gap: 13px;
+   align-items: flex-start;
+   margin-bottom: 25px
+ }
+
+ /* The number in a green square */
+ .form-section-title>span {
+   display: grid;
+   place-items: center;
+   flex: 0 0 39px;
+   height: 39px;
+   background: var(--green-light);
+   color: var(--green);
+   border-radius: 12px;
+   font-weight: 800
+ }
+
+ /* Form and tracker card titles */
+ .form-section-title h3,
+ .tracker-card h3 {
+   font-size: 1.25rem;
+   font-weight: 700;
+   margin: 0 0 4px
+ }
+
+ /* Small text under a form heading */
+ .form-section-title p {
+   color: var(--muted);
+   font-size: .82rem;
+   margin: 0
+ }
+
+ /* Labels above inputs */
+ .form-label {
+   font-weight: 700;
+   font-size: .84rem;
+   margin-bottom: 8px
+ }
+
+ /* Text boxes and dropdowns */
+ .form-control,
+ .form-select {
+   border: 1px solid #e1e8e1;
+   border-radius: 11px;
+   min-height: 48px;
+   padding: 11px 14px;
+   color: var(--ink);
+   font-size: .9rem
+ }
+
+ /* Green glow when a box is selected */
+ .form-control:focus,
+ .form-select:focus {
+   border-color: #83b99a;
+   box-shadow: 0 0 0 .2rem rgba(36, 122, 80, .1)
+ }
+
+ /* Box with a unit (cm, kg) inside it */
+ .input-with-unit {
+   position: relative
+ }
+
+ /* Room on the right for the unit */
+ .input-with-unit .form-control {
+   padding-right: 55px
+ }
+
+ /* The unit text inside the box */
+ .input-with-unit>span {
+   position: absolute;
+   right: 14px;
+   top: 50%;
+   transform: translateY(-50%);
+   color: var(--muted);
+   font-size: .8rem;
+   pointer-events: none
+ }
+
+ /* Ticked checkboxes and radios turn green */
+ .form-check-input:checked {
+   background-color: var(--green);
+   border-color: var(--green)
+ }
+
+ /* Small grey helper text (used on many pages) */
+ .small-muted {
+   color: var(--muted);
+   font-size: .8rem
+ }
+
+ /* =========================================================
+    DIET PLANNER: RESULTS
+    Used on: planner.html
+    The green box showing BMI, calories and targets after the form is submitted.
+    ========================================================= */
+
+ /* Green results box */
+ .results-card {
+   background: #f2f8f1;
+   border: 1px solid #e0eddf;
+   border-radius: 22px;
+   padding: 28px
+ }
+
+ /* Title row of the results box */
+ .results-header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-wrap: wrap;
+   gap: 12px
+ }
+
+ /* Label in the results title */
+ .results-header .eyebrow {
+   margin-bottom: 5px
+ }
+
+ /* Results heading */
+ .results-header h3 {
+   font-weight: 800;
+   margin: 0
+ }
+
+ /* Small white pill labels */
+ .result-badge,
+ .today-pill {
+   background: #fff;
+   color: var(--green);
+   border-radius: 30px;
+   padding: 7px 12px;
+   font-size: .72rem;
+   font-weight: 700
+ }
+
+ /* One result box (BMI, calories...) */
+ .result-tile {
+   background: #fff;
+   border: 1px solid #e6eee5;
+   border-radius: 15px;
+   padding: 17px;
+   height: 100%
+ }
+
+ /* Small grey text in a result box */
+ .result-tile small,
+ .result-tile span {
+   display: block;
+   color: var(--muted);
+   font-size: .75rem
+ }
+
+ /* The big number in a result box */
+ .result-tile strong {
+   display: block;
+   font: 800 1.8rem var(--heading);
+   margin: 5px 0;
+   color: var(--green-dark)
+ }
+
+ /* Explanation text under the results */
+ .result-message {
+   color: #52675a;
+   font-size: .88rem;
+   line-height: 1.7
+ }
+
+ /* =========================================================
+    FOOD TRACKER AND PROGRESS
+    Used on: tracker.html, progress.html
+    Calorie total, progress bar, food list, chart and weight history.
+    ========================================================= */
+
+ /* Light background for tracker cards */
+ .tracker-card {
+   background: #fbfcf9
+ }
+
+ /* Today's calorie total box */
+ .calorie-total {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #eef6ec;
+   border-radius: 16px;
+   padding: 17px 20px;
+   margin: 23px 0 17px
+ }
+
+ /* Small text in the total box */
+ .calorie-total small {
+   color: var(--muted);
+   font-size: .75rem
+ }
+
+ /* The big calorie number */
+ .calorie-total strong {
+   display: block;
+   font: 800 2rem var(--heading);
+   color: var(--green-dark)
+ }
+
+ /* 'kcal' next to the number */
+ .calorie-total strong small {
+   font: 600 .8rem var(--font)
+ }
+
+ /* Icon in the total box */
+ .calorie-icon {
+   width: 43px;
+   height: 43px;
+   border-radius: 13px;
+   background: #fff;
+   color: var(--orange);
+   display: grid;
+   place-items: center;
+   font-size: 22px
+ }
+
+ /* Grey progress bar track */
+ .custom-progress {
+   height: 9px;
+   background: #e5ebe3;
+   border-radius: 20px
+ }
+
+ /* Green part of the progress bar */
+ .custom-progress .progress-bar {
+   background: var(--green);
+   border-radius: 20px;
+   transition: width .35s
+ }
+
+ /* List of foods eaten today (scrolls if long) */
+ .food-list {
+   display: flex;
+   flex-direction: column;
+   gap: 9px;
+   max-height: 270px;
+   overflow-y: auto
+ }
+
+ /* One food in the list */
+ .food-row {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #fff;
+   border: 1px solid var(--line);
+   border-radius: 12px;
+   padding: 11px 13px;
+   gap: 10px
+ }
+
+ /* Food name */
+ .food-row strong {
+   display: block;
+   font-size: .84rem
+ }
+
+ /* Meal type under the food name */
+ .food-row small {
+   color: var(--muted);
+   font-size: .72rem
+ }
+
+ /* Calories and remove button */
+ .food-row-right {
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   white-space: nowrap;
+   font-size: .82rem;
+   font-weight: 700
+ }
+
+ /* Red x button to remove a food */
+ .remove-food {
+   border: 0;
+   background: #fff0ed;
+   color: #c35b49;
+   border-radius: 8px;
+   width: 28px;
+   height: 28px;
+   font-size: 17px
+ }
+
+ /* Message shown when a list is empty */
+ .empty-state {
+   text-align: center;
+   color: var(--muted);
+   padding: 20px 10px;
+   font-size: .82rem
+ }
+
+ /* Icon in the empty message */
+ .empty-state span {
+   font-size: 30px
+ }
+
+ /* Box for the weight chart (progress page) */
+ .chart-wrap {
+   min-height: 210px;
+   position: relative
+ }
+
+ /* List of saved weights (progress page) */
+ .weight-history {
+   display: flex;
+   flex-direction: column;
+   gap: 8px
+ }
+
+ /* One saved weight */
+ .weight-entry {
+   display: flex;
+   justify-content: space-between;
+   padding: 10px 12px;
+   border: 1px solid var(--line);
+   border-radius: 10px;
+   background: white;
+   font-size: .82rem
+ }
+
+ /* =========================================================
+    RECIPES PAGE: SEARCH AND CARDS
+    Used on: recipes.html
+    Search box and the recipe cards with photo, name and calories.
+    ========================================================= */
+
+ /* Cream background behind the recipes */
+ .recipes-section {
+   background: #fbfaf5
+ }
+
+ /* Search box container */
+ .search-wrap {
+   position: relative
+ }
+
+ /* Search icon inside the box */
+ .search-wrap>span {
+   position: absolute;
+   top: 6px;
+   left: 15px;
+   font-size: 25px;
+   color: var(--green)
+ }
+
+ /* Rounded search input */
+ .search-wrap input {
+   padding-left: 48px;
+   border-radius: 30px
+ }
+
+ /* One recipe card */
+ .recipe-card {
+   background: #fff;
+   border: 1px solid #edf0e9;
+   border-radius: 19px;
+   overflow: hidden;
+   height: 100%;
+   transition: .25s
+ }
+
+ /* Card lifts up on hover */
+ .recipe-card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 15px 35px rgba(38, 65, 42, .1)
+ }
+
+ /* Recipe photo */
+ .recipe-card img {
+   width: 100%;
+   height: 190px;
+   object-fit: cover
+ }
+
+ /* Recipe name */
+ .recipe-card h3 {
+   font-size: 1.15rem;
+   font-weight: 700;
+   margin: 8px 0
+ }
+
+ /* Recipe description */
+ .recipe-card p {
+   color: var(--muted);
+   font-size: .82rem;
+   line-height: 1.6;
+   margin-bottom: 16px
+ }
+
+ /* Time and calories line */
+ .recipe-card small {
+   color: var(--muted);
+   font-size: .72rem;
+   font-weight: 600
+ }
+
+ /* Orange BREAKFAST / LUNCH label */
+ .meal-type {
+   color: var(--orange);
+   letter-spacing: 1.5px;
+   font-size: .65rem;
+   font-weight: 800
+ }
+
+ /* =========================================================
+    HOME PAGE: CLOSING BOX
+    Used on: index.html
+    The green 'Make room for better habits' box at the bottom.
+    ========================================================= */
+
+ /* Space around the closing box */
+ .closing-cta {
+   padding: 30px 0 75px;
+   background: #fff
+ }
+
+ /* The rounded green box */
+ .cta-inner {
+   position: relative;
+   overflow: hidden;
+   border-radius: 25px;
+   background: #eaf4e8;
+   padding: 43px 48px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 25px
+ }
+
+ /* Heading in the box */
+ .cta-inner h2 {
+   font-size: clamp(1.8rem, 4vw, 2.8rem);
+   font-weight: 800;
+   letter-spacing: -1px
+ }
+
+ /* Text in the box */
+ .cta-inner p {
+   color: #65786a;
+   margin: 8px 0 0
+ }
+
+ /* Large faded star in the background */
+ .cta-deco {
+   position: absolute;
+   right: 25%;
+   top: -40px;
+   color: rgba(36, 122, 80, .08);
+   font-size: 180px;
+   pointer-events: none
+ }
+
+ /* =========================================================
+    FOOTER AND POP-UP MESSAGE
+    Used on: every page
+    Footer at the bottom of each page, and the small toast message in the corner.
+    ========================================================= */
+
+ /* Footer spacing and top border */
+ .footer {
+   padding: 27px 0 18px;
+   border-top: 1px solid var(--line)
+ }
+
+ /* Footer text */
+ .footer p {
+   color: var(--muted);
+   font-size: .78rem
+ }
+
+ /* Smaller logo in the footer */
+ .footer .navbar-brand {
+   font-size: 1.3rem
+ }
+
+ /* Green footer links (Back to top, About us, Contact) */
+ .back-top {
+   color: var(--green);
+   text-decoration: none;
+   font-weight: 700;
+   font-size: .8rem
+ }
+
+ /* Disclaimer line at the very bottom */
+ .footer-note {
+   border-top: 1px solid var(--line);
+   padding-top: 14px;
+   margin-top: 17px;
+   font-size: .7rem !important
+ }
+
+ /* Pop-up message in the corner (e.g. 'Saved!') */
+ .toast {
+   border: 1px solid var(--line);
+   border-radius: 13px;
+   box-shadow: 0 12px 30px rgba(0, 0, 0, .1)
+ }
+
+ /* Top of the pop-up */
+ .toast-header {
+   border-radius: 13px 13px 0 0
+ }
+
+ /* Green dot in the pop-up */
+ .toast-dot {
+   width: 9px;
+   height: 9px;
+   border-radius: 50%;
+   background: var(--green);
+   margin-right: 8px
+ }
+
+ /* =========================================================
+    ABOUT PAGE
+    Used on: about.html
+    The large photo, heading, value cards and the disclaimer box.
+    ========================================================= */
+
+ /* Large rounded photo */
+ .about-image {
+   width: 100%;
+   height: 420px;
+   object-fit: cover;
+   border-radius: 25px
+ }
+
+ /* Big 'Better choices...' heading */
+ .display-heading {
+   font-size: clamp(2rem, 4vw, 3.1rem);
+   font-weight: 800;
+   letter-spacing: -1.4px
+ }
+
+ /* About page paragraphs */
+ .body-copy {
+   color: var(--muted);
+   line-height: 1.8
+ }
+
+ /* The 3 value cards */
+ .value-card {
+   height: 100%;
+   padding: 25px;
+   border: 1px solid var(--line);
+   border-radius: 18px
+ }
+
+ /* Icon in a value card */
+ .value-card>span {
+   font-size: 27px;
+   color: var(--green)
+ }
+
+ /* Value card title */
+ .value-card h3 {
+   font-size: 1.1rem;
+   font-weight: 700;
+   margin: 14px 0 7px
+ }
+
+ /* Value card text */
+ .value-card p {
+   font-size: .85rem;
+   color: var(--muted);
+   margin: 0
+ }
+
+ /* Peach 'A quick note' box */
+ .disclaimer-box {
+   padding: 20px 23px;
+   border-radius: 15px;
+   background: #fff7ed;
+   border: 1px solid #f7e6d5;
+   color: #72533c
+ }
+
+ /* Text in the note box */
+ .disclaimer-box p {
+   font-size: .84rem;
+   line-height: 1.7;
+   margin-top: 7px
+ }
+
+ /* =========================================================
+    TABLET AND PHONE LAYOUT (responsive)
+    Used on: every page
+    These rules only apply on smaller screens.
+    ========================================================= */
+
+ /* TABLET LAYOUT: only on screens 991px wide or less */
+ @media(max-width:991px) {
+   .hero-section {
+     padding: 55px 0
+   }
+
+   .hero-section h1 {
+     font-size: 4.2rem
+   }
+
+   .hero-image-wrap {
+     height: 360px
+   }
+
+   .note-top {
+     left: 0
+   }
+
+   .note-bottom {
+     right: 0
+   }
+ }
+
+ /* PHONE LAYOUT: only on screens 575px wide or less */
+ @media(max-width:575px) {
+   .hero-section {
+     padding: 43px 0 55px
+   }
+
+   .hero-section h1 {
+     font-size: 3.5rem;
+     letter-spacing: -2.5px
+   }
+
+   .hero-image-wrap {
+     height: 290px
+   }
+
+   .floating-note {
+     padding: 9px 11px
+   }
+
+   .floating-note strong {
+     font-size: .72rem
+   }
+
+   .floating-note small {
+     font-size: .64rem
+   }
+
+   .section-space {
+     padding: 62px 0
+   }
+
+   .form-card,
+   .tracker-card,
+   .results-card {
+     padding: 21px
+   }
+
+   .page-hero {
+     padding: 48px 0
+   }
+
+   .cta-inner {
+     padding: 30px 24px;
+     align-items: flex-start;
+     flex-direction: column
+   }
+
+   .footer .container:first-child {
+     align-items: flex-start !important;
+     flex-direction: column
+   }
+
+   .about-image {
+     height: 300px
+   }
+ }
+
+ /* =========================================================
+    EXPLORE PAGE: INTERACTIVE PLATE
+    Used on: explore.html
+    The plate picture, the clickable food buttons (hotspots) and the highlighted fact.
+    ========================================================= */
+
+ /* Round plate picture drawn with an SVG image */
+ .plate-map {
+   position: relative;
+   width: 100%;
+   max-width: 420px;
+   aspect-ratio: 1 / 1;
+   margin: 0 auto;
+   border-radius: 50%;
+   border: 6px solid #e6efe9;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+   background-color: #f8fbf9;
+   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><circle cx='200' cy='200' r='190' fill='%23ffffff' stroke='%23d4e4da' stroke-width='4'/><path d='M200,200 L200,15 A185,185 0 0,0 15,200 Z' fill='%23e8f5ee'/><path d='M200,200 L15,200 A185,185 0 0,0 200,385 Z' fill='%23fdeeee'/><path d='M200,200 L200,15 A185,185 0 0,1 385,200 Z' fill='%23fdf6e7'/><path d='M200,200 L385,200 A185,185 0 0,1 200,385 Z' fill='%23eef3fc'/><circle cx='200' cy='200' r='185' fill='none' stroke='%23cfe0d6' stroke-width='3'/></svg>");
+   background-size: cover;
+   background-position: center;
+ }
+
+ /* Clickable food button on the plate */
+ .hotspot {
+   position: absolute;
+   transform: translate(-50%, -50%);
+   padding: 0.45rem 0.9rem;
+   border: 2px solid #247a50;
+   border-radius: 999px;
+   background-color: #ffffff;
+   color: #1b5c3c;
+   font-weight: 600;
+   font-size: 0.875rem;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+   cursor: pointer;
+   transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+ }
+
+ /* Button grows and turns green on hover or keyboard focus */
+ .hotspot:hover,
+ .hotspot:focus-visible {
+   transform: translate(-50%, -50%) scale(1.1);
+   background-color: #247a50;
+   color: #ffffff;
+   box-shadow: 0 6px 16px rgba(36, 122, 80, 0.35);
+   outline: 3px solid rgba(36, 122, 80, 0.3);
+   outline-offset: 2px;
+ }
+
+ /* Position of the Vegetables button */
+ .hotspot--vegetables {
+   top: 34%;
+   left: 32%;
+ }
+
+ /* Position of the Fruits button */
+ .hotspot--fruits {
+   top: 67%;
+   left: 33%;
+ }
+
+ /* Position of the Grains button */
+ .hotspot--grains {
+   top: 34%;
+   left: 68%;
+ }
+
+ /* Position of the Protein button */
+ .hotspot--protein {
+   top: 67%;
+   left: 67%;
+ }
+
+ /* Position of the Dairy button */
+ .hotspot--dairy {
+   top: 14%;
+   left: 86%;
+ }
+
+ /* Fact box that has just been revealed */
+ .fact--active {
+   border-left: 4px solid #247a50;
+   background-color: #f3faf6;
+ }
+
+ /* =========================================================
+    DUPLICATE: the rules from here down to the next big
+    comment are an exact copy of the EXPLORE PAGE rules above.
+    They can be deleted - the site will look the same.
+    ========================================================= */
+
+ .plate-map {
+   position: relative;
+   width: 100%;
+   max-width: 420px;
+   aspect-ratio: 1/1;
+   margin: 0 auto;
+   border-radius: 50%;
+   border: 6px solid #e6efe9;
+   box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+   background: #f8fbf9 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><circle cx='200' cy='200' r='190' fill='%23ffffff' stroke='%23d4e4da' stroke-width='4'/><path d='M200,200 L200,15 A185,185 0 0,0 15,200 Z' fill='%23e8f5ee'/><path d='M200,200 L15,200 A185,185 0 0,0 200,385 Z' fill='%23fdeeee'/><path d='M200,200 L200,15 A185,185 0 0,1 385,200 Z' fill='%23fdf6e7'/><path d='M200,200 L385,200 A185,185 0 0,1 200,385 Z' fill='%23eef3fc'/><circle cx='200' cy='200' r='185' fill='none' stroke='%23cfe0d6' stroke-width='3'/></svg>") center/cover no-repeat;
+ }
+
+ .hotspot {
+   position: absolute;
+   transform: translate(-50%, -50%);
+   padding: .4rem .85rem;
+   border: 2px solid #247a50;
+   border-radius: 999px;
+   background: #fff;
+   color: #1b5c3c;
+   font-weight: 600;
+   font-size: .875rem;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+   cursor: pointer;
+   transition: transform .25s ease, background-color .25s ease, color .25s ease, box-shadow .25s ease;
+ }
+
+ .hotspot:hover,
+ .hotspot:focus-visible {
+   transform: translate(-50%, -50%) scale(1.1);
+   background: #247a50;
+   color: #fff;
+   box-shadow: 0 6px 16px rgba(36, 122, 80, .35);
+   outline: 3px solid rgba(36, 122, 80, .3);
+   outline-offset: 2px;
+ }
+
+ .hotspot--vegetables {
+   top: 34%;
+   left: 32%;
+ }
+
+ .hotspot--fruits {
+   top: 67%;
+   left: 33%;
+ }
+
+ .hotspot--grains {
+   top: 34%;
+   left: 68%;
+ }
+
+ .hotspot--protein {
+   top: 67%;
+   left: 67%;
+ }
+
+ .hotspot--dairy {
+   top: 14%;
+   left: 86%;
+ }
+
+ .fact--active {
+   border-left: 4px solid #247a50;
+   background: #f3faf6;
+ }
+
+ /* =========================================================
+    ACCESSIBILITY: SKIP LINK
+    Used on: every page that has the link (contact, account)
+    Hidden link that appears when a keyboard user presses Tab.
+    ========================================================= */
+
+ /* Skip link hidden off-screen */
+ .skip-link {
+   position: absolute;
+   left: -999px;
+   top: 8px;
+   background: var(--green);
+   color: #fff;
+   padding: 8px 14px;
+   border-radius: 8px;
+   z-index: 2000;
+ }
+
+ /* Skip link slides into view on Tab */
+ .skip-link:focus {
+   left: 8px;
+ }
+
+ /* =========================================================
+    FORM ERROR MESSAGES
+    Used on: contact.html, account.html
+    Red text under a field and the red summary box.
+    ========================================================= */
+
+ /* Red error text under a field */
+ .field-error {
+   color: #b42318;
+   font-size: .82rem;
+   margin-top: 4px;
+ }
+
+ /* Hide the error space when there is no error */
+ .field-error:empty {
+   display: none;
+ }
+
+ /* Red 'Please fix the following' box (contact page) */
+ .error-summary {
+   border: 2px solid #b42318;
+   border-radius: 14px;
+   padding: 16px 20px;
+   margin-bottom: 22px;
+   background: #fff5f4;
+ }
+
+ /* Heading in the error box */
+ .error-summary h2 {
+   font-size: 1.05rem;
+   color: #b42318;
+   margin: 0 0 8px;
+ }
+
+ /* List of errors */
+ .error-summary ul {
+   margin: 0;
+   padding-left: 18px;
+ }
+
+ /* Each error is a link to its field */
+ .error-summary a {
+   color: #b42318;
+   font-weight: 600;
+ }
+
+ /* =========================================================
+    CONTACT PAGE
+    Used on: contact.html
+    Radio button heading and the 'Your requests' list.
+    ========================================================= */
+
+ /* 'Preferred contact time' heading size */
+ fieldset legend {
+   font-size: .84rem;
+ }
+
+ /* 'Your requests' list */
+ .request-list {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+ }
+
+ /* One request: white card with a green bar */
+ .request-item {
+   background: #fff;
+   border: 1px solid var(--line);
+   border-left: 4px solid var(--green);
+   border-radius: 12px;
+   padding: 12px 14px;
+ }
+
+ /* Name, email and date on their own lines */
+ .request-item strong,
+ .request-item span,
+ .request-item small {
+   display: block;
+ }
+
+ /* Small grey text for email and date */
+ .request-item span,
+ .request-item small {
+   color: var(--muted);
+   font-size: .8rem;
+ }
+
+ /* The message text */
+ .request-item p {
+   margin: 6px 0;
+   font-size: .88rem;
+ }
+
+ /* =========================================================
+    ACCESSIBILITY: KEYBOARD FOCUS
+    Used on: every page
+    Orange outline around a link, button or field when using the keyboard.
+    ========================================================= */
+
+ /* Orange focus outline */
+ a:focus-visible,
+ button:focus-visible,
+ .form-control:focus-visible,
+ .form-select:focus-visible {
+   outline: 3px solid var(--orange);
+   outline-offset: 2px;
+ }
+
+ /* =========================================================
+    NAVIGATION: LOG IN / SIGN UP
+    Used on: every page
+    Log in link, Sign up button and the 'Hi, name' greeting.
+    ========================================================= */
+
+ /* Log in and Sign up side by side */
+ .auth-nav {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+ }
+
+ /* 'Hi, name' text after logging in */
+ .nav-greeting {
+   font-weight: 700;
+   font-size: .9rem;
+   color: var(--green-dark);
+ }
+
+ /* =========================================================
+    FOOTER LINKS
+    Used on: every page
+    The About us and Contact links in the footer.
+    ========================================================= */
+
+ /* Space between the footer links */
+ .footer-links {
+   display: flex;
+   gap: 16px;
+ }
+
+ /* =========================================================
+    ACCOUNT PAGE (LOG IN / SIGN UP)
+    Used on: account.html
+    Background, the two tabs and the 'incorrect password' message.
+    ========================================================= */
+
+ /* Cream background behind the form */
+ .account-section {
+   background: var(--cream);
+ }
+
+ /* Pale green bar holding the two tabs (50/50 grid) */
+ .account-tabs {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 6px;
+   background: var(--green-light);
+   padding: 5px;
+   border-radius: 14px;
+ }
+
+ /* Each tab button */
+ .account-tab {
+   border: 0;
+   background: transparent;
+   padding: 10px;
+   border-radius: 10px;
+   font-weight: 700;
+   color: var(--muted);
+   transition: background-color .2s, color .2s;
+ }
+
+ /* Selected tab turns white and looks raised */
+ .account-tab.active {
+   background: #fff;
+   color: var(--green-dark);
+   box-shadow: 0 3px 10px rgba(0, 0, 0, .06);
+ }
+
+ /* Hide the message box when it is empty */
+ .form-message:empty {
+   display: none;
+ }
+
+ /* Message box (e.g. 'Email or password is incorrect') */
+ .form-message {
+   padding: 10px 14px;
+   border-radius: 10px;
+   margin-bottom: 14px;
+   font-size: .88rem;
+ }
+
+ /* Red colours for the message box */
+ .form-message.error {
+   background: #fff5f4;
+   color: #b42318;
+   border: 1px solid #f4c7c1;
+ }
+
+ /* =========================================================
+    RECIPES PAGE: POP-UP
+    Used on: recipes.html
+    The recipe pop-up with photo, facts, ingredients, method and tip.
+    ========================================================= */
+
+ /* Hand cursor: the whole card can be clicked */
+ .recipe-item {
+   cursor: pointer;
+ }
+
+ /* Pop-up window: rounded corners */
+ .recipe-modal {
+   border: 0;
+   border-radius: 22px;
+   overflow: hidden;
+ }
+
+ /* Photo at the top of the pop-up */
+ .recipe-modal-img {
+   width: 100%;
+   height: 240px;
+   object-fit: cover;
+ }
+
+ /* Row of facts (time, servings, calories...) */
+ .recipe-facts {
+   list-style: none;
+   padding: 0;
+   margin: 0 0 20px;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+ }
+
+ /* One fact as a green pill */
+ .recipe-facts li {
+   background: var(--green-light);
+   color: var(--green-dark);
+   border-radius: 30px;
+   padding: 6px 12px;
+   font-size: .8rem;
+   font-weight: 700;
+   white-space: nowrap;
+ }
+
+ /* Ingredients list */
+ .recipe-ingredients {
+   padding-left: 18px;
+   font-size: .92rem;
+   line-height: 1.8;
+ }
+
+ /* Numbered method steps */
+ .recipe-method {
+   padding-left: 20px;
+   font-size: .92rem;
+   line-height: 1.7;
+ }
+
+ /* Space between steps */
+ .recipe-method li {
+   margin-bottom: 8px;
+ }
+
+ /* Peach tip box */
+ .recipe-tip {
+   background: #fff7ed;
+   border-radius: 12px;
+   padding: 12px 16px;
+   color: #72533c;
+   font-size: .88rem;
+   margin: 10px 0 0;
+ }
+
+ /* =========================================================
+    DIET PLANNER: SUGGESTED FOODS AND RECIPES
+    Used on: planner.html
+    Food 'chips' and recipe cards that match the user's goal.
+    ========================================================= */
+
+ /* White box around the suggestions */
+ .suggestions-card {
+   background: #fff;
+   border: 1px solid var(--line);
+   border-radius: 22px;
+   padding: 28px;
+ }
+
+ /* Suggestions heading */
+ .suggestions-card h3 {
+   font-weight: 800;
+ }
+
+ /* Row of suggested foods */
+ .food-chips {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+ }
+
+ /* One suggested food as a green pill */
+ .food-chips li {
+   background: var(--green-light);
+   color: var(--green-dark);
+   padding: 7px 14px;
+   border-radius: 30px;
+   font-weight: 600;
+   font-size: .85rem;
+ }
+
+ /* Suggested recipe card (links to the recipe) */
+ .suggest-recipe {
+   display: block;
+   height: 100%;
+   border: 1px solid var(--line);
+   border-radius: 15px;
+   overflow: hidden;
+   text-decoration: none;
+   color: var(--ink);
+   transition: transform .2s, box-shadow .2s;
+ }
+
+ /* Card lifts up on hover */
+ .suggest-recipe:hover {
+   transform: translateY(-4px);
+   box-shadow: 0 12px 25px rgba(38, 65, 42, .1);
+   color: var(--ink);
+ }
+
+ /* Recipe photo */
+ .suggest-recipe img {
+   width: 100%;
+   height: 110px;
+   object-fit: cover;
+ }
+
+ /* Name and details on their own lines */
+ .suggest-recipe strong,
+ .suggest-recipe small {
+   display: block;
+   padding: 0 12px;
+ }
+
+ /* Recipe name */
+ .suggest-recipe strong {
+   padding-top: 10px;
+   font-size: .92rem;
+ }
+
+ /* Type, time and calories */
+ .suggest-recipe small {
+   color: var(--muted);
+   font-size: .75rem;
+   padding-bottom: 12px;
+ }
+
+ /* =========================================================
+    NAVIGATION ON SMALL SCREENS
+    Used on: every page
+    Extra space around Log in / Sign up when the menu folds up.
+    ========================================================= */
+
+ /* Only on screens 991px wide or less */
+ @media (max-width: 991px) {
+   .auth-nav {
+     padding: 8px 0;
+   }
+ }
+
+ /* =========================================================
+    RECIPES PAGE: CUISINE FILTER AND TILES
+    Used on: recipes.html, planner.html
+    All / English / Indian / Nepali buttons and the coloured tiles for recipes without a photo.
+    ========================================================= */
+
+ /* Row of filter buttons */
+ .cuisine-filters {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 8px;
+   margin-bottom: 10px;
+ }
+
+ /* Cuisine filter button */
+ .filter-btn {
+   border: 1px solid var(--line);
+   background: #fff;
+   color: var(--ink);
+   padding: 9px 18px;
+   border-radius: 30px;
+   font-weight: 700;
+   font-size: .85rem;
+   min-height: 44px;
+   transition: background-color .2s, color .2s, border-color .2s;
+ }
+
+ /* Green border on hover */
+ .filter-btn:hover {
+   border-color: var(--green);
+ }
+
+ /* Selected filter turns green */
+ .filter-btn.active {
+   background: var(--green);
+   border-color: var(--green);
+   color: #fff;
+ }
+
+ /* Coloured tile shown when a recipe has no photo */
+ .recipe-tile {
+   display: grid;
+   place-items: center;
+   height: 190px;
+   color: #fff;
+   font: 800 1.6rem var(--heading);
+   letter-spacing: -.5px;
+ }
+
+ /* Blue tile for English recipes */
+ .tile-english {
+   background: linear-gradient(135deg, #2f4f7f, #5476a8);
+ }
+
+ /* Orange tile for Indian recipes */
+ .tile-indian {
+   background: linear-gradient(135deg, #d9731a, #f0a742);
+ }
+
+ /* Red tile for Nepali recipes */
+ .tile-nepali {
+   background: linear-gradient(135deg, #a3262f, #d2494f);
+ }
+
+ /* Green tile for everyday recipes */
+ .tile-everyday {
+   background: linear-gradient(135deg, #185b3a, #3f9a6a);
+ }
+
+ /* Tile size inside the pop-up */
+ .recipe-modal-img.recipe-tile {
+   height: 160px;
+   font-size: 2rem;
+ }
+
+ /* Tile size on planner suggestion cards */
+ .suggest-recipe .recipe-tile {
+   height: 110px;
+   font-size: 1.2rem;
+ }
+
+ /* =========================================================
+    DIET PLANNER: 7-DAY MEAL PLAN
+    Used on: planner.html
+    The weekly plan with a card for each day and a calorie bar.
+    ========================================================= */
+
+ /* White box around the weekly plan */
+ .week-plan-card {
+   background: #fff;
+   border: 1px solid var(--line);
+   border-radius: 22px;
+   padding: 28px;
+ }
+
+ /* Title row with the Shuffle button */
+ .week-plan-head {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   gap: 16px;
+   flex-wrap: wrap;
+   margin-bottom: 20px;
+ }
+
+ /* Plan heading */
+ .week-plan-head h3 {
+   font-weight: 800;
+ }
+
+ /* Grid of day cards (fits as many per row as possible) */
+ .week-days {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+   gap: 14px;
+ }
+
+ /* One day card */
+ .week-day {
+   border: 1px solid var(--line);
+   border-radius: 16px;
+   padding: 16px;
+   background: #fbfcf9;
+   display: flex;
+   flex-direction: column;
+ }
+
+ /* Day name (Monday...) */
+ .week-day h4 {
+   font-size: 1.05rem;
+   font-weight: 800;
+   color: var(--green-dark);
+   margin-bottom: 10px;
+ }
+
+ /* List of the day's meals */
+ .week-meals {
+   list-style: none;
+   padding: 0;
+   margin: 0 0 12px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   flex: 1;
+ }
+
+ /* One meal */
+ .week-meals li {
+   display: flex;
+   flex-direction: column;
+ }
+
+ /* Orange BREAKFAST / LUNCH label */
+ .week-meal-type {
+   font-size: .7rem;
+   font-weight: 800;
+   color: var(--orange);
+   letter-spacing: .5px;
+ }
+
+ /* Dish name (links to the recipe) */
+ .week-meals a {
+   color: var(--ink);
+   font-weight: 700;
+   font-size: .9rem;
+   text-decoration: none;
+ }
+
+ /* Dish name turns green on hover */
+ .week-meals a:hover {
+   color: var(--green);
+   text-decoration: underline;
+ }
+
+ /* Cuisine and calories */
+ .week-meals small {
+   color: var(--muted);
+   font-size: .75rem;
+ }
+
+ /* '1,200 kcal of 1,600' line */
+ .week-total {
+   font-weight: 700;
+   font-size: .85rem;
+   margin: 0 0 6px;
+ }
+
+ /* Grey calorie bar track */
+ .week-bar {
+   height: 8px;
+   background: #e5ebe3;
+   border-radius: 10px;
+   overflow: hidden;
+ }
+
+ /* Green part of the calorie bar */
+ .week-bar span {
+   display: block;
+   height: 100%;
+   background: var(--green);
+   border-radius: 10px;
+ }
+
+ /* Hint under the bar */
+ .week-note {
+   color: var(--muted);
+   font-size: .75rem;
+   margin-top: 6px;
+ }

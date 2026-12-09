@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan | Eat Smart, Live Well</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS and Custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon">✳</span> Nutri<span>Plan</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="planner.html">Diet planner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tracker.html" aria-current="page">Food tracker</a></li>
+                    <li class="nav-item"><a class="nav-link" href="progress.html">Progress</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2 auth-nav" id="authNav"><a class="nav-link d-inline-block" href="account.html">Log in</a> <a class="btn btn-green btn-sm px-4" href="account.html#signup">Sign up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Food Tracker Page Heading -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">AWARENESS, NOT PRESSURE</div>
+                <h1>Your daily <span>food diary.</span></h1>
+                <p>Add meals and snacks as you go. NutriPlan will keep an estimated calorie total for you.</p>
+            </div>
+        </section>
+
+        <!-- Food Entry Form and Daily Food Diary -->
+        <section class="section-space">
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                    <!-- Add Food Form -->
+                    <div class="col-lg-5">
+                        <div class="form-card h-100">
+
+                            <div class="form-section-title">
+                                <span>＋</span>
+                                <div>
+                                    <h3>Add food</h3>
+                                    <p>Record a meal or snack.</p>
+                                </div>
+                            </div>
+
+                            <form id="foodForm" novalidate>
+
+                                <div class="mb-3">
+                                    <label for="foodName" class="form-label">Food name</label>
+                                    <input type="text" class="form-control" id="foodName" placeholder="e.g. Apple" maxlength="60" required>
+                                    <div class="invalid-feedback">Please enter a food name.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="foodCalories" class="form-label">Calories (approx.)</label>
+                                    <div class="input-with-unit">
+                                        <input type="number" class="form-control" id="foodCalories" min="1" max="3000" placeholder="e.g. 95" required>
+                                        <span>kcal</span>
+                                    </div>
+                                    <div class="invalid-feedback">Enter a value from 1 to 3000.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="foodType" class="form-label">Meal type</label>
+                                    <select id="foodType" class="form-select">
+                                        <option>Breakfast</option>
+                                        <option>Lunch</option>
+                                        <option>Dinner</option>
+                                        <option>Snack</option>
+                                    </select>
+                                </div>
+
+                                <button class="btn btn-green w-100" type="submit">Add to my day +</button>
+                            </form>
+
+                        </div>
+                    </div>
+
+                    <!-- Daily Food Diary -->
+                    <div class="col-lg-6">
+                        <div class="tracker-card h-100">
+
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <div class="eyebrow">TODAY'S FOOD LOG</div>
+                                    <h3>Your food diary</h3>
+                                </div>
+                                <span class="today-pill" id="todayDate">Today</span>
+                            </div>
+
+                            <!-- Total Calories -->
+                            <div class="calorie-total">
+                                <div>
+                                    <small>Total logged</small>
+                                    <strong><span id="totalCalories">0</span> <small>kcal</small></strong>
+                                </div>
+                                <div class="calorie-icon">♨</div>
+                            </div>
+
+                            <!-- Calorie Progress Bar -->
+                            <div class="progress custom-progress mb-3">
+                                <div class="progress-bar" id="calorieProgress" role="progressbar" style="width:0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+
+                            <div class="d-flex justify-content-between small-muted mb-3">
+                                <span>Logged so far</span>
+                                <span id="progressText">Add foods to begin</span>
+                            </div>
+
+                            <!-- Food List -->
+                            <div id="foodList" class="food-list">
+                                <div class="empty-state">
+                                    <span>🍽️</span>
+                                    <p>Your food diary is empty.<br>Add your first food to get started.</p>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-link text-danger p-0 mt-3 d-none" id="clearFoods">Clear today's food log</button>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="footer">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon">✳</span> Nutri<span>Plan</span>
+            </a>
+
+            <p class="mb-0">Eat smart. Live well. © <span class="year"></span> NutriPlan</p>
+            <span class="footer-links"><a href="about.html" class="back-top">About us</a> <a href="contact.html" class="back-top">Contact</a></span> <a href="#top" class="back-top">Back to top ↑</a>
+
+        </div>
+
+        <div class="container">
+            <p class="footer-note">NutriPlan provides general educational estimates only. It is not a substitute for personalised medical or dietetic advice.</p>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="siteToast" class="toast" role="status" aria-live="polite">
+
+            <div class="toast-header">
+                <span class="toast-dot"></span>
+                <strong class="me-auto">NutriPlan</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+
+            <div class="toast-body" id="toastMessage">Done!</div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+<script src="js/vendor/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+    <script src="js/food-tracker.js"></script>
+
+</body>
+</html>
